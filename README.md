@@ -78,89 +78,56 @@ A Django application for quizzes, questions, answer records, user attempts, and 
 
 ## 🌈 04. My Development Journey
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=65&section=header&text=FROM%20FOUNDATIONS%20TO%20BACKEND%20%26%20AI&fontSize=24&fontColor=FFFFFF&color=gradient&animation=fadeIn" alt="Development journey heading" />
-</p>
+<p align="center"><strong>FROM PROGRAMMING FUNDAMENTALS TO BACKEND &amp; AI ENGINEERING</strong></p>
 
-<table width="100%" cellspacing="0" cellpadding="12">
-  <tr>
-    <td width="45%" align="right" valign="middle">
-      <h3>🟢 01 · Programming Foundations</h3>
-      <b><code>Python</code> · <code>C</code> · <code>SQL</code> · <code>OOP</code> · <code>DSA</code></b>
-      <br><br>
-      Built strong programming fundamentals, logical thinking, problem-solving abilities, and a base understanding of database concepts.
-    </td>
-    <td width="10%" align="center"><b>🟢</b><br><font color="#22c55e">│</font></td>
-    <td width="45%"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td align="center"><b>🔵</b><br><font color="#3b82f6">│</font></td>
-    <td valign="middle">
-      <h3>02 · Web &amp; Backend Development</h3>
-      <b><code>Django</code> · <code>Django ORM</code> · <code>SQLite</code></b>
-      <br><br>
-      Developed web applications, relational models, authentication flows, and backend business logic.
-    </td>
-  </tr>
-  <tr>
-    <td width="45%" align="right" valign="middle">
-      <h3>🟣 03 · REST API Engineering</h3>
-      <b><code>DRF</code> · <code>JWT</code> · <code>Postman</code></b>
-      <br><br>
-      Designed REST endpoints, serializers, permissions, authentication, and protected API resources.
-    </td>
-    <td width="10%" align="center"><b>🟣</b><br><font color="#a855f7">│</font></td>
-    <td width="45%"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td align="center"><b>🟠</b><br><font color="#f97316">│</font></td>
-    <td valign="middle">
-      <h3>04 · Integrations &amp; Data Extraction</h3>
-      <b><code>Requests</code> · <code>Beautiful Soup</code> · <code>Razorpay</code></b>
-      <br><br>
-      Worked with HTTP communication, HTML parsing, external services, and secure payment integration workflows.
-    </td>
-  </tr>
-  <tr>
-    <td width="45%" align="right" valign="middle">
-      <h3>🔴 05 · Background Processing</h3>
-      <b><code>Celery</code> · <code>Redis</code> · <code>RabbitMQ</code></b>
-      <br><br>
-      Explored asynchronous task processing and implemented background PDF invoice generation.
-    </td>
-    <td width="10%" align="center"><b>🔴</b><br><font color="#ef4444">│</font></td>
-    <td width="45%"></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td align="center"><b>🟡</b></td>
-    <td valign="middle">
-      <h3>06 · AI Application Development</h3>
-      <b><code>LangChain</code> · <code>Hugging Face</code> · <code>ChromaDB</code></b>
-      <br><br>
-      Built RAG pipelines with document processing, embeddings, vector retrieval, and context-grounded LLM responses.
-    </td>
-  </tr>
-</table>
+A step-by-step journey through the concepts and projects I’ve explored so far:
+
+1. ### 🟢 Programming Foundations
+   **Python · C · SQL · OOP · DSA**  
+   Built programming fundamentals, logical thinking, problem-solving skills, and an understanding of database concepts.
+
+   **↓**
+
+2. ### 🔵 Web &amp; Backend Development
+   **Django · Django ORM · SQLite**  
+   Developed web applications, database models, authentication flows, and backend business logic.
+
+   **↓**
+
+3. ### 🟣 REST API Engineering
+   **Django REST Framework · JWT · Postman**  
+   Implemented REST endpoints, serializers, authentication, and protected API resources.
+
+   **↓**
+
+4. ### 🟠 Integrations &amp; Data Extraction
+   **Requests · Beautiful Soup · Razorpay**  
+   Worked with HTTP communication, HTML parsing, external services, and payment integration workflows.
+
+   **↓**
+
+5. ### 🔴 Background Processing
+   **Celery · Redis · RabbitMQ**  
+   Explored asynchronous task processing and implemented background PDF invoice generation using Celery.
+
+   **↓**
+
+6. ### 🟡 AI Application Development
+   **LangChain · Hugging Face · ChromaDB**  
+   Built a RAG pipeline involving document processing, embeddings, vector retrieval, and context-grounded LLM responses.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CONTINUOUS-Development-22c55e?style=for-the-badge" alt="Continuous development" />
-  <img src="https://img.shields.io/badge/BETTER-Architecture-3b82f6?style=for-the-badge" alt="Better architecture" />
-  <img src="https://img.shields.io/badge/BETTER-Software-a855f7?style=for-the-badge" alt="Better software" />
+  <strong>CONTINUOUS DEVELOPMENT → BETTER ARCHITECTURE → BETTER SOFTWARE</strong>
 </p>
 
 ### What this journey represents
 
-| Stage | Practical outcome |
-| :---: | --- |
-| 🟢 **Foundations** | Strong programming and problem-solving skills |
-| 🔵 **Backend** | Working Django applications and relational models |
-| 🟣 **API engineering** | REST APIs, serialization, JWT, and permissions |
-| 🟠 **Integrations** | HTTP services, data extraction, and payment workflows |
-| 🔴 **Background processing** | Reliable asynchronous invoice generation |
-| 🟡 **AI engineering** | Document-based retrieval and RAG applications |
+- 🟢 **Foundations** — programming fundamentals and problem-solving
+- 🔵 **Backend** — working Django applications and relational models
+- 🟣 **API engineering** — REST APIs, JWT authentication, and protected resources
+- 🟠 **Integrations** — external services, data extraction, and payment workflows
+- 🔴 **Background processing** — asynchronous invoice generation
+- 🟡 **AI engineering** — document-based retrieval and RAG applications
 
 ---
 
@@ -180,18 +147,10 @@ Outside development, I enjoy badminton and cricket.
 
 ## GitHub activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gshrok21&show_icons=true&theme=tokyonight&hide_border=true" alt="Ganesh's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gshrok21&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
+To avoid unreliable third-party statistics cards, explore my live GitHub activity directly:
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gshrok21&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gshrok21&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
+- [Contribution activity and pinned repositories](https://github.com/gshrok21?tab=overview)
+- [All public repositories](https://github.com/gshrok21?tab=repositories)
 
 ---
 
