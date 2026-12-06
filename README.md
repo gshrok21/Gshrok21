@@ -74,6 +74,96 @@ A Django application for quizzes, questions, answer records, user attempts, and 
 
 `Python` `Django` `SQLite` `Django ORM`
 
+---
+
+## 🌈 04. My Development Journey
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=65&section=header&text=FROM%20FOUNDATIONS%20TO%20BACKEND%20%26%20AI&fontSize=24&fontColor=FFFFFF&color=gradient&animation=fadeIn" alt="Development journey heading" />
+</p>
+
+<table width="100%" cellspacing="0" cellpadding="12">
+  <tr>
+    <td width="45%" align="right" valign="middle">
+      <h3>🟢 01 · Programming Foundations</h3>
+      <b><code>Python</code> · <code>C</code> · <code>SQL</code> · <code>OOP</code> · <code>DSA</code></b>
+      <br><br>
+      Built strong programming fundamentals, logical thinking, problem-solving abilities, and a base understanding of database concepts.
+    </td>
+    <td width="10%" align="center"><b>🟢</b><br><font color="#22c55e">│</font></td>
+    <td width="45%"></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><b>🔵</b><br><font color="#3b82f6">│</font></td>
+    <td valign="middle">
+      <h3>02 · Web &amp; Backend Development</h3>
+      <b><code>Django</code> · <code>Django ORM</code> · <code>SQLite</code></b>
+      <br><br>
+      Developed web applications, relational models, authentication flows, and backend business logic.
+    </td>
+  </tr>
+  <tr>
+    <td width="45%" align="right" valign="middle">
+      <h3>🟣 03 · REST API Engineering</h3>
+      <b><code>DRF</code> · <code>JWT</code> · <code>Postman</code></b>
+      <br><br>
+      Designed REST endpoints, serializers, permissions, authentication, and protected API resources.
+    </td>
+    <td width="10%" align="center"><b>🟣</b><br><font color="#a855f7">│</font></td>
+    <td width="45%"></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><b>🟠</b><br><font color="#f97316">│</font></td>
+    <td valign="middle">
+      <h3>04 · Integrations &amp; Data Extraction</h3>
+      <b><code>Requests</code> · <code>Beautiful Soup</code> · <code>Razorpay</code></b>
+      <br><br>
+      Worked with HTTP communication, HTML parsing, external services, and secure payment integration workflows.
+    </td>
+  </tr>
+  <tr>
+    <td width="45%" align="right" valign="middle">
+      <h3>🔴 05 · Background Processing</h3>
+      <b><code>Celery</code> · <code>Redis</code> · <code>RabbitMQ</code></b>
+      <br><br>
+      Explored asynchronous task processing and implemented background PDF invoice generation.
+    </td>
+    <td width="10%" align="center"><b>🔴</b><br><font color="#ef4444">│</font></td>
+    <td width="45%"></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><b>🟡</b></td>
+    <td valign="middle">
+      <h3>06 · AI Application Development</h3>
+      <b><code>LangChain</code> · <code>Hugging Face</code> · <code>ChromaDB</code></b>
+      <br><br>
+      Built RAG pipelines with document processing, embeddings, vector retrieval, and context-grounded LLM responses.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CONTINUOUS-Development-22c55e?style=for-the-badge" alt="Continuous development" />
+  <img src="https://img.shields.io/badge/BETTER-Architecture-3b82f6?style=for-the-badge" alt="Better architecture" />
+  <img src="https://img.shields.io/badge/BETTER-Software-a855f7?style=for-the-badge" alt="Better software" />
+</p>
+
+### What this journey represents
+
+| Stage | Practical outcome |
+| :---: | --- |
+| 🟢 **Foundations** | Strong programming and problem-solving skills |
+| 🔵 **Backend** | Working Django applications and relational models |
+| 🟣 **API engineering** | REST APIs, serialization, JWT, and permissions |
+| 🟠 **Integrations** | HTTP services, data extraction, and payment workflows |
+| 🔴 **Background processing** | Reliable asynchronous invoice generation |
+| 🟡 **AI engineering** | Document-based retrieval and RAG applications |
+
+---
+
 ## What I’m learning and building toward
 
 - Maintainable backend architecture and efficient database/ORM usage
@@ -81,28 +171,6 @@ A Django application for quizzes, questions, answer records, user attempts, and 
 - Robust payment workflows and distributed background processing
 - System design, data structures, and algorithms
 - Advanced RAG and AI-powered applications
-
-  ## 04. MY DEVELOPMENT JOURNEY
-
-\<p align="center">   \<b>FROM PROGRAMMING FUNDAMENTALS TO BACKEND & AI ENGINEERING\</b> \</p>
-
-\<table width="100%">   \<tr>     \<td width="45%" align="right">       \<h3>01. Programming Foundations\</h3>       \<p>Python · C · SQL · OOP · DSA\</p>       \<p>Built programming fundamentals, logical thinking, problem-solving abilities and an understanding of database concepts.\</p>     \</td>     \<td width="10%" align="center">       🟢\<br>│     \</td>     \<td width="45%">\</td>   \</tr>   \<tr>     \<td>\</td>     \<td align="center">🔵\<br>│\</td>     \<td>       \<h3>02. Web & Backend Development\</h3>       \<p>Django · Django ORM · SQLite\</p>       \<p>Developed web applications, database models, authentication flows and backend business logic.\</p>     \</td>   \</tr>   \<tr>     \<td align="right">       \<h3>03. REST API Engineering\</h3>       \<p>Django REST Framework · JWT · Postman\</p>       \<p>Implemented REST endpoints, serializers, authentication and protected API resources.\</p>     \</td>     \<td align="center">🟣\<br>│\</td>     \<td>\</td>   \</tr>   \<tr>     \<td>\</td>     \<td align="center">🟠\<br>│\</td>     \<td>       \<h3>04. Integrations & Data Extraction\</h3>       \<p>Requests · Beautiful Soup · Razorpay\</p>       \<p>Worked with HTTP communication, HTML parsing, external services and payment integration workflows.\</p>     \</td>   \</tr>   \<tr>     \<td align="right">       \<h3>05. Background Processing\</h3>       \<p>Celery · Redis · RabbitMQ\</p>       \<p>Explored asynchronous task processing and implemented background PDF invoice generation using Celery.\</p>     \</td>     \<td align="center">🔴\<br>│\</td>     \<td>\</td>   \</tr>   \<tr>     \<td>\</td>     \<td align="center">🟡\</td>     \<td>       \<h3>06. AI Application Development\</h3>       \<p>LangChain · Hugging Face · ChromaDB\</p>       \<p>Built a RAG pipeline involving document processing, embeddings, vector retrieval and context-grounded LLM responses.\</p>     \</td>   \</tr> \</table>
-
-\<p align="center">   \<b>CONTINUOUS DEVELOPMENT → BETTER ARCHITECTURE → BETTER SOFTWARE\</b> \</p>
-
----
-
-### What This Journey Represents
-
-| Stage                 | Practical Outcome                       |
-| --------------------- | --------------------------------------- |
-| Foundations           | Programming and problem-solving         |
-| Backend               | Working Django applications             |
-| API Engineering       | REST API development and JWT            |
-| Integrations          | External services and payment workflows |
-| Background Processing | Asynchronous invoice generation         |
-| AI Engineering        | Document-based RAG application          |
-
 
 ## Leadership and activities
 
