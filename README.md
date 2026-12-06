@@ -82,6 +82,28 @@ A Django application for quizzes, questions, answer records, user attempts, and 
 - System design, data structures, and algorithms
 - Advanced RAG and AI-powered applications
 
+  ## 04. MY DEVELOPMENT JOURNEY
+
+\<p align="center">   \<b>FROM PROGRAMMING FUNDAMENTALS TO BACKEND & AI ENGINEERING\</b> \</p>
+
+\<table width="100%">   \<tr>     \<td width="45%" align="right">       \<h3>01. Programming Foundations\</h3>       \<p>Python · C · SQL · OOP · DSA\</p>       \<p>Built programming fundamentals, logical thinking, problem-solving abilities and an understanding of database concepts.\</p>     \</td>     \<td width="10%" align="center">       🟢\<br>│     \</td>     \<td width="45%">\</td>   \</tr>   \<tr>     \<td>\</td>     \<td align="center">🔵\<br>│\</td>     \<td>       \<h3>02. Web & Backend Development\</h3>       \<p>Django · Django ORM · SQLite\</p>       \<p>Developed web applications, database models, authentication flows and backend business logic.\</p>     \</td>   \</tr>   \<tr>     \<td align="right">       \<h3>03. REST API Engineering\</h3>       \<p>Django REST Framework · JWT · Postman\</p>       \<p>Implemented REST endpoints, serializers, authentication and protected API resources.\</p>     \</td>     \<td align="center">🟣\<br>│\</td>     \<td>\</td>   \</tr>   \<tr>     \<td>\</td>     \<td align="center">🟠\<br>│\</td>     \<td>       \<h3>04. Integrations & Data Extraction\</h3>       \<p>Requests · Beautiful Soup · Razorpay\</p>       \<p>Worked with HTTP communication, HTML parsing, external services and payment integration workflows.\</p>     \</td>   \</tr>   \<tr>     \<td align="right">       \<h3>05. Background Processing\</h3>       \<p>Celery · Redis · RabbitMQ\</p>       \<p>Explored asynchronous task processing and implemented background PDF invoice generation using Celery.\</p>     \</td>     \<td align="center">🔴\<br>│\</td>     \<td>\</td>   \</tr>   \<tr>     \<td>\</td>     \<td align="center">🟡\</td>     \<td>       \<h3>06. AI Application Development\</h3>       \<p>LangChain · Hugging Face · ChromaDB\</p>       \<p>Built a RAG pipeline involving document processing, embeddings, vector retrieval and context-grounded LLM responses.\</p>     \</td>   \</tr> \</table>
+
+\<p align="center">   \<b>CONTINUOUS DEVELOPMENT → BETTER ARCHITECTURE → BETTER SOFTWARE\</b> \</p>
+
+---
+
+### What This Journey Represents
+
+| Stage                 | Practical Outcome                       |
+| --------------------- | --------------------------------------- |
+| Foundations           | Programming and problem-solving         |
+| Backend               | Working Django applications             |
+| API Engineering       | REST API development and JWT            |
+| Integrations          | External services and payment workflows |
+| Background Processing | Asynchronous invoice generation         |
+| AI Engineering        | Document-based RAG application          |
+
+
 ## Leadership and activities
 
 As a **Training and Placement Cell Coordinator at BIET Jhansi**, I support placement communication, company outreach, and recruitment coordination. I have also served as an IT Branch Forum Coordinator and participated in Smart India Hackathon (SIH) and college technical and cultural activities, including Mahotsava.
